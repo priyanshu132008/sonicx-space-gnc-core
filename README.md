@@ -17,7 +17,7 @@
 
 ## 1. Executive Summary & Tech Moat
 
-SonicX Space Technologies is developing a **6-DOF Neuro-Symbolic Flight Computer** for real-time launch vehicle attitude control and orbital insertion. Our architecture merges the adaptive power of deep reinforcement learning with the rigid mathematical determinism of a compile-time-verified Rust Gatekeeper.
+SonicX Space Technologies is developing a **6-DOF Neuro-Symbolic AI Flight Computer** for real-time launch vehicles , UAVs & eVTOLs.attitude control and orbital insertion. Our architecture merges the adaptive power of deep reinforcement learning with the rigid mathematical determinism of a compile-time-verified Rust Gatekeeper.
 
 ### The Neuro-Symbolic Advantage
 
